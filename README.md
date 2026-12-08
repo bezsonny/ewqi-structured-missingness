@@ -1,6 +1,19 @@
 # EWQI Structured Missingness — v1.0.0-rc1
 
-Research software release candidate accompanying the chapter by Vitalii Bezsonnyi and Vitalina Babenko, *Reliability of Machine Learning-Assisted Hydrochemical Water Quality Assessment under Structured Missingness: An Entropy-Based Approach for Smart Water Monitoring* (R3). This is an unpublished release candidate intended for private repository staging, not a public release or a Zenodo record. Authors must approve licensing, contributors and publication before public deposit.
+Research software release candidate accompanying the chapter by Vitalii Bezsonnyi and Vitalina Babenko, *Reliability of Machine Learning-Assisted Hydrochemical Water Quality Assessment under Structured Missingness: An Entropy-Based Approach for Smart Water Monitoring* (R3). This is a release candidate intended for private repository staging, not a public release or a Zenodo record. The software is licensed under the MIT License; public release of the research materials remains subject to final checks and approval.
+
+## Authorship and contributions
+
+This software supports a joint scientific study by Vitalii Bezsonnyi and Vitalina Babenko.
+
+- **Vitalii Bezsonnyi** ([ORCID](https://orcid.org/0000-0001-8089-7724)): research software development, computational implementation, and scientific contribution to the study.
+- **Vitalina Babenko** ([ORCID](https://orcid.org/0000-0002-4816-4579)): scientific contribution to the joint research project and co-authorship of the associated chapter.
+
+The authorship of the associated scientific publication is distinct from software authorship and copyright ownership. For software citation, see `CITATION.cff`.
+
+## License
+
+The original research software is distributed under the MIT License (see [LICENSE](LICENSE)). Copyright (c) 2026 Vitalii Bezsonnyi. The source dataset and any third-party materials remain subject to their respective licenses.
 
 ## Input and environment
 
@@ -35,4 +48,4 @@ EWQI7 is an adapted seven-parameter research score, not statutory ecological sta
 
 ## Before public release
 
-Confirm contributor names/ORCIDs and copyright/license with both authors, inspect archived outputs for release, verify the private repository, publish a tagged release only after approval, archive the approved version in Zenodo and cite its actual DOI. This candidate deliberately has no assigned DOI or assumed software license. The source dataset license is separate. 
+Confirm contributor metadata and approval to publish the joint research materials, inspect archived outputs for release, verify the private repository and complete a fresh-environment reproduction test. Resolve or document and justify the outstanding diagnostic tolerance discrepancy before publishing a tagged release. Archive the approved version in Zenodo and cite its actual DOI. This candidate has no assigned software DOI. The source dataset license is separate. 
