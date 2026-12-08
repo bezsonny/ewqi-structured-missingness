@@ -1,0 +1,15 @@
+Primary 2546 [('Historical', 1356), ('Transition 2019-2021', 121), ('Recent', 207)]
+      test       scenario          method      MAE     RMSE  class_agreement  underclassification  severe_missed
+Historical      Empirical Renormalisation 1.631653 2.618127         0.559538             0.029621       0.029266
+Historical      Empirical          Median 0.633450 1.155160         0.772542             0.089430       0.026483
+Historical      Empirical   Random forest 0.169637 0.425265         0.935914             0.031293       0.025443
+Historical Matched random Renormalisation 0.773333 1.278090         0.718658             0.136160       0.063609
+Historical Matched random          Median 0.625733 1.172185         0.794862             0.083161       0.003823
+Historical Matched random   Random forest 0.256702 0.603003         0.907842             0.021829       0.005168
+    Recent      Empirical Renormalisation 1.008464 1.539274         0.693237             0.070853       0.007724
+    Recent      Empirical          Median 0.791414 1.426148         0.623349             0.292271       0.000000
+    Recent      Empirical   Random forest 0.562846 0.904129         0.751691             0.168277       0.014431
+    Recent Matched random Renormalisation 0.774985 1.433572         0.676973             0.217713       0.110976
+    Recent Matched random          Median 0.694298 1.378003         0.691948             0.185668       0.002439
+    Recent Matched random   Random forest 0.466275 0.858795         0.811433             0.048792       0.005894
+{'observations_sha256': '48c223eeefc9fae255e225880e1a730545570ca2a97db1ca1684513cf08f117c', 'dataset_records': 59670, 'don_records': 6958, 'don_posts': 87, 'recent_records': 1147, 'recent_empty': 844, 'recent_complete': 207, 'recent_partial': 96, 'train_flagged': 2, 'hist_flagged': 0, 'recent_flagged': 0, 'held_out_ids': [27173, 27174, 27176, 27179, 27185, 27188, 27189, 27195, 27205, 27208]}

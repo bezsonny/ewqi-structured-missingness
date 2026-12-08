@@ -1,0 +1,150 @@
+[
+  {
+    "file": "prior_validated/ewqi7/cluster_bootstrap.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/coverage.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/coverage7.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/empirical_masks.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/lower_bound_actual_partial.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/lower_bound_actual_summary.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/lower_bound_simulation.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/parameter_errors.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/reference_values.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/results.csv",
+    "status": "mismatch: DataFrame.iloc[:, 17] (column name=\"spearman_count\") are different\n\nDataFrame.iloc[:, 17] (column name=\"spearman_count\") values are different (5.55556 %)\n[index]: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]\n[left]:  [0.5202038671542132, 0.3484656570953971, 0.455985950735217, 0.2827169606388296, 0.2782060709831626, 0.3454393739624"
+  },
+  {
+    "file": "prior_validated/ewqi7/risk_coverage.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/sample_sizes.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/single_parameter_omission.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/validation_extension.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/weighted_coverage_errors.csv",
+    "status": "match"
+  },
+  {
+    "file": "prior_validated/ewqi7/weights.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/band_counts.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/correlation_Historical.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/correlation_Recent.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/correlation_Train.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/correlation_Transition.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/distributions.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/performance.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/permutation_sensitivity.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/post_errors.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/threshold_metrics.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/urban_Kharkiv_river_names.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/urban_Lopan_names.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/urban_Udy_names.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/urban_city_named_posts.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/urban_name_screen.csv",
+    "status": "match"
+  },
+  {
+    "file": "R1/weight_reference_sensitivity.csv",
+    "status": "match"
+  },
+  {
+    "file": "R3/additional_bootstrap.csv",
+    "status": "match"
+  },
+  {
+    "file": "R3/post_overlap_errors.csv",
+    "status": "match"
+  },
+  {
+    "file": "R3/recent_by_post.csv",
+    "status": "match"
+  },
+  {
+    "file": "R3/recent_by_year.csv",
+    "status": "match"
+  },
+  {
+    "file": "R3/recent_selection.csv",
+    "status": "match"
+  }
+]

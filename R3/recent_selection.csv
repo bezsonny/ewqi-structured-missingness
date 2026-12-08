@@ -1,0 +1,7 @@
+status,events,posts,parameter,n_observed,median,q25,q75
+complete,207,14,BSK5,207,3.58,3.54,4.4
+complete,207,14,HSK,207,22.0,17.6,26.6
+none,844,48,BSK5,0,,,
+none,844,48,HSK,0,,,
+partial,96,16,BSK5,96,3.54,3.455,3.585
+partial,96,16,HSK,96,19.22,17.2,24.125

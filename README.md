@@ -1,0 +1,38 @@
+# EWQI Structured Missingness — v1.0.0-rc1
+
+Research software release candidate accompanying the chapter by Vitalii Bezsonnyi and Vitalina Babenko, *Reliability of Machine Learning-Assisted Hydrochemical Water Quality Assessment under Structured Missingness: An Entropy-Based Approach for Smart Water Monitoring* (R3). This is an unpublished release candidate intended for private repository staging, not a public release or a Zenodo record. Authors must approve licensing, contributors and publication before public deposit.
+
+## Input and environment
+
+Obtain the frozen Ukrainian surface-water archive v1.1.1: https://doi.org/10.5281/zenodo.24041329. Use the exact ZIP `Zenodo_Dataset_v1.1.1_FINAL_upload_files.zip` supplied for the chapter. ZIP SHA-256: `c4ca763681b570e42c2c9bef04e0f2c2e293bea4efaf67f92c5d2d9e4371de9e`. The software checks this hash. Source observations are not included or modified. The upstream curation software is separate: https://doi.org/10.5281/zenodo.24040748.
+
+Tested in Python 3.13.5 with the versions listed in requirements.txt. Example:
+
+```sh
+python -m venv .venv
+# activate the environment (platform-dependent)
+python -m pip install -r requirements.txt
+python run_all.py /path/to/Zenodo_Dataset_v1.1.1_FINAL_upload_files.zip /path/to/new_output
+```
+
+Use an empty output directory. The entry point runs the original seven-parameter experiment, spatial/QC validation and lower-bound evaluation, supplementary plots, matched seven-score-field control, RF ablation and Ridge, selection audit and figure-generation scripts. Archived results remain unchanged. The earlier eight-parameter analysis remains a separate archived sensitivity experiment in `prior_validated/EWQI8_sensitivity/`; the main entry point does not rerun that alternative model.
+
+## Files and provenance
+
+- `prior_validated/ewqi7/`: source code, numerical tables and supporting figures for the primary fixed-score and sensitivity analyses, including bootstrap intervals versus simple baselines.
+- `R1/`: matched-scored-field experiments, comparative regression models, threshold metrics, station-level MAE, descriptive statistics and original figures. Folder name preserves historical provenance.
+- `R3/`: new selection summaries, station overlap errors, paired bootstrap comparisons versus RF-B and Ridge, revised conceptual architecture and reproducibility report. The new bootstrap uses paired post-level mean errors with event-count weighting; it does not refit models.
+- `chapter_figures.py`: generates the revised architecture and a numerical equivalent of the comparison figure (styling differs from the retained R1 image). The existing chapter comparison figure is preserved in `R1/fig3_r1.png`. Other quantitative chapter figures are in `prior_validated/ewqi7/`.
+- `run_all.py`: unified entry point and strict table check. `selection_audit.py`: descriptive audit. 
+
+## Reproduction report
+
+A complete run was performed in the pinned local environment. Of 37 comparable CSV tables, 36 met rtol=1e-9, atol=1e-11; in `prior_validated/ewqi7/results.csv` two rank-correlation diagnostic cells for Recent / Empirical / Random forest differed by approximately 1.11e-9 and 2.36e-6 (absolute), respectively. Their precise cause is not established. All other numerical fields in that table, the primary error metrics and the additional selection/paired-bootstrap tables match at the declared tolerance. The strict check reports the discrepancy and exits nonzero; see `R3/reproduction_checks.json`, `R3/reproduction_run.log`, and `R3/reproduced_primary_results.csv`. The chapter does not use the affected diagnostic coefficients. This run is not an independent external audit or a fresh-environment installation test.
+
+## Scope and responsible use
+
+EWQI7 is an adapted seven-parameter research score, not statutory ecological status or drinking-water safety. BOD5 is auxiliary only. The recent complete and partial records have distinct year/site composition; evaluation on simulated omissions of complete events is not validation of unknown actual missing concentrations. No operational IoT deployment, universally safe completeness threshold or calibrated individual prediction interval is claimed. Preserve measured, reconstructed and bounded states separately. The conceptual architecture includes independent measured-parameter reference checks.
+
+## Before public release
+
+Confirm contributor names/ORCIDs and copyright/license with both authors, inspect archived outputs for release, verify the private repository, publish a tagged release only after approval, archive the approved version in Zenodo and cite its actual DOI. This candidate deliberately has no assigned DOI or assumed software license. The source dataset license is separate. 

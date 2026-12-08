@@ -1,0 +1,9 @@
+parameter,label,reference,role
+BSK5,BOD5,3.0,Auxiliary predictor only; 3 is not a DSTU BOD5 threshold
+Hlorid,Chloride,100.0,EWQI7 denominator; DSTU 4808:2007 Table 1 class 2 upper bound (ion conversion where needed)
+Sulfat,Sulfate,120.0,EWQI7 denominator; DSTU 4808:2007 Table 1 class 2 upper bound (ion conversion where needed)
+Amoniy,Ammonium,0.3863568215892054,EWQI7 denominator; DSTU 4808:2007 Table 1 class 2 upper bound (ion conversion where needed)
+Nitrit,Nitrite,0.0328442921396444,EWQI7 denominator; DSTU 4808:2007 Table 1 class 2 upper bound (ion conversion where needed)
+Nitrat,Nitrate,2.2133219104733346,EWQI7 denominator; DSTU 4808:2007 Table 1 class 2 upper bound (ion conversion where needed)
+HSK,COD,30.0,EWQI7 denominator; DSTU 4808:2007 Table 1 class 2 upper bound (ion conversion where needed)
+Fosfat,Phosphate,0.1533076128365726,EWQI7 denominator; DSTU 4808:2007 Table 1 class 2 upper bound (ion conversion where needed)

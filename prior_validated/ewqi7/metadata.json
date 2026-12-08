@@ -1,0 +1,25 @@
+{
+  "observations_sha256": "48c223eeefc9fae255e225880e1a730545570ca2a97db1ca1684513cf08f117c",
+  "dataset_records": 59670,
+  "don_records": 6958,
+  "don_posts": 87,
+  "recent_records": 1147,
+  "recent_empty": 844,
+  "recent_complete": 207,
+  "recent_partial": 96,
+  "train_flagged": 2,
+  "hist_flagged": 0,
+  "recent_flagged": 0,
+  "held_out_ids": [
+    27173,
+    27174,
+    27176,
+    27179,
+    27185,
+    27188,
+    27189,
+    27195,
+    27205,
+    27208
+  ]
+}

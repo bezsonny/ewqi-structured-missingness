@@ -1,0 +1,9 @@
+R1/r1_experiment.py:26: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  city=b[b.Post_Name.str.contains(r'(?i)^р\.\s*(Харків|Лопань|Уди),.*м\.\s*Харков|^р\.\s*(Харків|Лопань|Уди),.*м\.\s*Харків',regex=True,na=False)].copy()
+fit RF-A
+fit RF-B
+fit RF-C
+fit Ridge
+evaluated Historical
+evaluated Transition
+evaluated Recent

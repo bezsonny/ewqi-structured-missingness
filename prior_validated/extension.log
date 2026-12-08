@@ -1,0 +1,33 @@
+{'training': 2546, 'QC_training': 2544, 'stable_training': 2459, 'stable_training_posts': 39, 'spatial_training': 1858, 'spatial_training_posts': 31, 'held_ids': [27173, 27174, 27176, 27179, 27185, 27188, 27189, 27195, 27205, 27208], 'spatial_test': 383, 'spatial_test_posts': 10, 'nonnegative_observations': True}
+                                   configuration                test        method  n_test  test_posts      MAE     RMSE  agreement  underclassification
+                              Primary replicated          Historical Random forest    1356          42 0.169637 0.425265   0.935914             0.031293
+                              Primary replicated          Transition Random forest     121          11 0.150055 0.244453   0.879063             0.004408
+                              Primary replicated              Recent Random forest     207          14 0.562846 0.904129   0.751691             0.168277
+              QC exclusion (fixed primary score)          Historical Random forest    1356          42 0.175945 0.429307   0.938668             0.028171
+              QC exclusion (fixed primary score)          Transition Random forest     121          11 0.155864 0.245865   0.885950             0.004408
+              QC exclusion (fixed primary score)              Recent Random forest     207          14 0.614237 1.029460   0.741224             0.183897
+                        Primary on stable subset          Historical Random forest    1292          40 0.160146 0.406449   0.945846             0.022317
+Stable-coordinate training (fixed primary score)          Historical Random forest    1292          40 0.164047 0.388109   0.945872             0.018111
+                        Primary on stable subset          Transition Random forest      98          10 0.151380 0.248818   0.940136             0.000000
+Stable-coordinate training (fixed primary score)          Transition Random forest      98          10 0.136004 0.204716   0.940136             0.000000
+                        Primary on stable subset              Recent Random forest     183          13 0.622082 0.950512   0.751730             0.178506
+Stable-coordinate training (fixed primary score)              Recent Random forest     183          13 0.624686 0.964915   0.751002             0.179964
+                Spatial holdout (refitted score) Historical held IDs Random forest     383          10 0.288151 0.593368   0.910357             0.069713
+      test  threshold  instances  positive  lower_bound_alerts  false_alerts  sensitivity  alert_fraction
+Historical          1      40680     40380               32997             0     0.817162        0.811136
+Historical          2      40680     32700               23086             0     0.705994        0.567502
+Historical          4      40680     13350               10408             0     0.779625        0.255851
+Historical          8      40680      3150                1649             0     0.523492        0.040536
+Transition          1       3630      3390                2686             0     0.792330        0.739945
+Transition          2       3630      2550                  52             0     0.020392        0.014325
+Transition          4       3630         0                   0             0          NaN        0.000000
+Transition          8       3630         0                   0             0          NaN        0.000000
+    Recent          1       6210      6210                4941             0     0.795652        0.795652
+    Recent          2       6210      4920                2742             0     0.557317        0.441546
+    Recent          4       6210      2610                1226             0     0.469732        0.197424
+    Recent          8       6210      1020                 206             0     0.201961        0.033172
+   threshold  partial_events  lower_bound_alerts
+0          1              96                  59
+1          2              96                  29
+2          4              96                   5
+3          8              96                   0

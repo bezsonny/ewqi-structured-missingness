@@ -1,0 +1,5 @@
+Re-execution of archived analysis.py from the original dataset ZIP: exit status 0.
+All 11 numerical/analytical CSV tables match archived versions at rtol=1e-10, atol=1e-12.
+The original generated reference_values.csv had three columns, while the archived file had four; the missing role metadata was restored in code and table. No numerical reference changed.
+Matched tables: cluster_bootstrap.csv, coverage.csv, coverage7.csv, empirical_masks.csv, parameter_errors.csv, reference_values.csv, results.csv, risk_coverage.csv, sample_sizes.csv, single_parameter_omission.csv, weighted_coverage_errors.csv, weights.csv
+The independently implemented validation_extension.py also reproduces primary empirical MAE and class agreement. It uses the same data, algorithm configuration and seeds, not independent primary measurements.

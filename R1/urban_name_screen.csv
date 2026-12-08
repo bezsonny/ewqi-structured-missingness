@@ -1,0 +1,17 @@
+name,period,events,complete,posts
+Udy,Train,314,311,5
+Udy,Historical,144,144,5
+Udy,Transition,70,1,4
+Udy,Recent,105,0,5
+Lopan,Train,86,85,2
+Lopan,Historical,64,64,2
+Lopan,Transition,27,1,2
+Lopan,Recent,36,0,2
+Kharkiv river,Train,49,49,2
+Kharkiv river,Historical,32,32,2
+Kharkiv river,Transition,27,1,2
+Kharkiv river,Recent,32,0,2
+Explicit Kharkiv-city/upstream names,Train,89,89,2
+Explicit Kharkiv-city/upstream names,Historical,64,64,2
+Explicit Kharkiv-city/upstream names,Transition,10,0,2
+Explicit Kharkiv-city/upstream names,Recent,95,0,5

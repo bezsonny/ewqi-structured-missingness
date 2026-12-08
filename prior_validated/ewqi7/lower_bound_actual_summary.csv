@@ -1,0 +1,5 @@
+threshold,partial_events,lower_bound_alerts
+1,96,59
+2,96,29
+4,96,5
+8,96,0

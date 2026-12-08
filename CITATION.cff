@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite the approved archived version of this software when available. This release candidate has no DOI."
+title: "EWQI Structured Missingness: Reproducible Research Software"
+type: software
+version: "1.0.0-rc1"
+authors:
+  - family-names: Bezsonnyi
+    given-names: Vitalii
+    orcid: "https://orcid.org/0000-0001-8089-7724"
+  - family-names: Babenko
+    given-names: Vitalina
+    orcid: "https://orcid.org/0000-0002-4816-4579"

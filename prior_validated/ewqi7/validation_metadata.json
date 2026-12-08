@@ -1,0 +1,23 @@
+{
+  "training": 2546,
+  "QC_training": 2544,
+  "stable_training": 2459,
+  "stable_training_posts": 39,
+  "spatial_training": 1858,
+  "spatial_training_posts": 31,
+  "held_ids": [
+    27173,
+    27174,
+    27176,
+    27179,
+    27185,
+    27188,
+    27189,
+    27195,
+    27205,
+    27208
+  ],
+  "spatial_test": 383,
+  "spatial_test_posts": 10,
+  "nonnegative_observations": true
+}

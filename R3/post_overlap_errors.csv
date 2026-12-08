@@ -1,0 +1,43 @@
+period,method,known_in_training,n,posts,MAE
+Historical,Lower bound,False,4,1,2.090380885423209
+Historical,Lower bound,True,1352,41,1.1988162654006924
+Historical,Median,False,4,1,1.300603129937762
+Historical,Median,True,1352,41,0.6314762185438016
+Historical,RF-A,False,4,1,1.1823301679799418
+Historical,RF-A,True,1352,41,0.5462314546312469
+Historical,RF-B,False,4,1,1.04091717970179
+Historical,RF-B,True,1352,41,0.19737346307338208
+Historical,RF-C,False,4,1,1.396545656442712
+Historical,RF-C,True,1352,41,0.16600678071302216
+Historical,Renormalisation,False,4,1,1.4377584632310487
+Historical,Renormalisation,True,1352,41,1.6322263822359384
+Historical,Ridge,False,4,1,0.9433434354340848
+Historical,Ridge,True,1352,41,0.48722738839722884
+Recent,Lower bound,False,143,10,1.3518172876789043
+Recent,Lower bound,True,64,4,1.5611886689284666
+Recent,Median,False,143,10,0.7592655742538338
+Recent,Median,True,64,4,0.8632464988154325
+Recent,RF-A,False,143,10,0.6688549021692428
+Recent,RF-A,True,64,4,0.8014722770306406
+Recent,RF-B,False,143,10,0.5561927463686777
+Recent,RF-B,True,64,4,0.6119693350685339
+Recent,RF-C,False,143,10,0.5633074670667739
+Recent,RF-C,True,64,4,0.5618143677642388
+Recent,Renormalisation,False,143,10,1.0003721951598294
+Recent,Renormalisation,True,64,4,1.0265446743074178
+Recent,Ridge,False,143,10,0.602697632596439
+Recent,Ridge,True,64,4,0.5738049105613114
+Transition,Lower bound,False,71,3,0.5874820669327302
+Transition,Lower bound,True,50,8,0.7471072242429816
+Transition,Median,False,71,3,0.2128154547423478
+Transition,Median,True,50,8,0.19356993270279843
+Transition,RF-A,False,71,3,0.16825073665428988
+Transition,RF-A,True,50,8,0.17109879305838752
+Transition,RF-B,False,71,3,0.14971854390661893
+Transition,RF-B,True,50,8,0.16060768676932097
+Transition,RF-C,False,71,3,0.1413770776725199
+Transition,RF-C,True,50,8,0.16237670326156292
+Transition,Renormalisation,False,71,3,0.7590704896703181
+Transition,Renormalisation,True,50,8,0.8910710596484326
+Transition,Ridge,False,71,3,0.4672593907490061
+Transition,Ridge,True,50,8,0.3787318559073682

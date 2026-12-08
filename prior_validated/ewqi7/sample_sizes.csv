@@ -1,0 +1,4 @@
+configuration,test,train_n,train_posts,test_n,test_posts,overlap_posts
+Primary,Historical,2546,41,1356,42,41
+Primary,Transition 2019-2021,2546,41,121,11,8
+Primary,Recent,2546,41,207,14,4
