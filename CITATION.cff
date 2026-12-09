@@ -1,8 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite the version-specific archived software DOI when available. Cite the associated scientific publication separately."
+message: "Please cite the archived version 1.0.0 using its version-specific DOI. Cite the associated scientific publication separately."
 title: "EWQI Structured Missingness: Reproducible Research Software"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25022051"
+date-released: "2026-12-09"
 authors:
   - family-names: Bezsonnyi
     given-names: Vitalii
