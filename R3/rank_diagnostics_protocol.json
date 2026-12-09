@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-09",
+  "evidence_sha256": "016e8e2f1c37fe10284b5edfcd168efc4748a31187a854762e8ccc2ead16c055",
+  "local_colab_byte_identical": true,
+  "rows": 54,
+  "coefficients_compared": 108,
+  "decimals_selected": 10,
+  "ten_and_twelve_decimal_results_identical": true,
+  "previous_colab_run": {
+    "strict_matches": 36,
+    "failed": 1,
+    "exit_code": 1
+  },
+  "verification_policy": {
+    "rtol": 1e-09,
+    "atol": 1e-11,
+    "diagnostic_exception": false
+  },
+  "original_table_sha256": "abc5fbe789295c2d2522a6be4ebd2f311eea7f9843a937a38eb0303e9cb01fb7",
+  "changes": [
+    {
+      "test": "Historical",
+      "scenario": "Empirical",
+      "method": "Renormalisation",
+      "column": "spearman_count",
+      "original": 0.5202038671542132,
+      "stabilized": 0.5202038671542132,
+      "absolute_difference": 0.0
+    },
+    {
+      "test": "Historical",
+      "scenario": "Empirical",
+      "method": "Renormalisation",
+      "column": "spearman_weight",
+      "original": 0.5202038671542132,
+      "stabilized": 0.5202038671542132,
+      "absolute_difference": 0.0
+    },
+    {
+      "test": "Historical",
+      "scenario": "Empirical",
+      "method": "Median",
+      "column": "spearman_count",
+      "original": 0.3484656570953971,
+      "stabilized": 0.34846582943033527,
+      "absolute_difference": 1.723349381532735e-07
+    },
+    {
+      "test": "Historical",
+      "scenario": "Empirical",
+      "method": "Median",
+      "column": "spearman_weight",
+      "original": 0.3484656570953971,
+      "stabilized": 0.34846582943033527,
+      "absolute_difference": 1.723349381532735e-07
+    },
+    {
+      "test": "Historical",
+      "scenario": "Empirical",
+      "method": "Random forest",
+      "column": "spearman_count",
+      "original": 0.455985950735217,
+      "stabilized": 0.455985950735217,
+      "absolute_difference": 0.0
+    },
+    {
+      "test": "Historical",
+      "scenario": "Empirical",
+      "method": "Random forest",
+      "column": "spearman_weight",
+      "original": 0.455985950735217,
+      "stabilized": 0.455985950735217,
+      "absolute_difference": 0.0
+    },
+    {
+      "test": "Historical",
+      "scenario": "Matched random",
+      "method": "Renormalisation",
+      "column": "spearman_count",
+      "original": 0.2827169606388296,
+      "stabilized": 0.2827169621634647,
+      "absolute_difference": 1.524635084848569e-09
+    },
+    {
+      "test": "Historical",
+      "scenario": "Matched random",
+      "method": "Renormalisation",
+      "column": "spearman_weight",
+      "original": 0.43749647955366,
+      "stabilized": 0.43749648191298957,
+      "absolute_difference": 2.3593295650492507e-09
+    },
+    {
+      "test": "Historical",
+      "scenario": "Matched random",
+      "method": "Median",
+      "column": "spearman_count",
+      "original": 0.27820607098316263,
+      "stabilized": 0.2782071981933717,
+      "absolute_difference": 1.127210209062035e-06
+    },
+    {
+      "test": "Historical",
+      "scenario": "Matched random",
+      "method": "Median",
+      "column": "spearman_weight",
+      "original": 0.4538688848092902,
+      "stabilized": 0.4538646001665898,
+      "absolute_difference": 4.284642700413954e-06
+    },
+    {
+      "test": "Historical",
+      "scenario": "Matched random",
+      "method": "Random forest",
+      "column": "spearman_count",
+      "original": 0.34543937396240637,
+      "stabilized": 0.3454393758268146,
+      "absolute_difference": 1.864408238905213e-09
+    },
+    {
+      "test": "Historical",
+      "scenario": "Matched random",
+      "method": "Random forest",
+      "column": "spearman_weight",
+      "original": 0.4716609498935176,
+      "stabilized": 0.47166095243917006,
+      "absolute_difference": 2.5456524666012115e-09
+    },
+    {
+      "test": "Transition 2019-2021",
+      "scenario": "Empirical",
+      "method": "Renormalisation",
+      "column": "spearman_count",
+      "original": 0.5953248211758828,
+      "stabilized": 0.5953248333113348,
+      "absolute_difference": 1.2135451976647005e-08
+    },
+    {
+      "test": "Transition 2019-2021",
+      "scenario": "Empirical",
+      "method": "Renormalisation",
+      "column": "spearman_weight",
+      "original": 0.5945241896861111,
+      "stabilized": 0.5953248333113348,
+      "absolute_difference": 0.0008006436252236959
+    },
+    {
+      "test": "Transition 2019-2021",
+      "scenario": "Empirical",
+      "method": "Median",
+      "column": "spearman_count",
+      "original": 0.504751821949698,
+      "stabilized": 0.5047752927137937,
+      "absolute_difference": 2.3470764095701036e-05
+    },
+    {
+      "test": "Transition 2019-2021",
+      "scenario": "Empirical",
+      "method": "Median",
+      "column": "spearman_weight",
+      "original": 0.502867924097796,
+      "stabilized": 0.5047752927137937,
+      "absolute_difference": 0.0019073686159977177
+    },
+    {
+      "test": "Transition 2019-2021",
+      "scenario": "Empirical",
+      "method": "Random forest",
+      "column": "spearman_count",
+      "original": 0.4748871617298974,
+      "stabilized": 0.4748871617298974,
+      "absolute_difference": 0.0
+    },
+    {
+      "test": "Transition 2019-2021",
+      "scenario": "Empirical",
+      "method": "Random forest",
+      "column": "spearman_weight",
+      "original": 0.47380491073422953,
+      "stabilized": 0.4748871617298974,
+      "absolute_difference": 0.0010822509956678883
+    },
+    {
+      "test": "Transition 2019-2021",
+      "scenario": "Matched random",
+      "method": "Renormalisation",
+      "column": "spearman_count",
+      "original": 0.29322050706159036,
+      "stabilized": 0.29322050774204245,
+      "absolute_difference": 6.804520835679284e-10
+    },
+    {
+      "test": "Transition 2019-2021",
+      "scenario": "Matched random",
+      "method": "Renormalisation",
+      "column": "spearman_weight",
+      "original": 0.3661950712230785,
+      "stabilized": 0.3661864471033438,
+      "absolute_difference": 8.624119734679248e-06
+    },
+    {
+      "test": "Transition 2019-2021",
+      "scenario": "Matched random",
+      "method": "Median",
+      "column": "spearman_count",
+      "original": 0.3820865575802527,
+      "stabilized": 0.38207968582000523,
+      "absolute_difference": 6.871760247439962e-06
+    },
+    {
+      "test": "Transition 2019-2021",
+      "scenario": "Matched random",
+      "method": "Median",
+      "column": "spearman_weight",
+      "original": 0.5019161663393601,
+      "stabilized": 0.5019049775673092,
+      "absolute_difference": 1.1188772050862994e-05
+    },
+    {
+      "test": "Transition 2019-2021",
+      "scenario": "Matched random",
+      "method": "Random forest",
+      "column": "spearman_count",
+      "original": 0.40810951742767393,
+      "stabilized": 0.4081095183747392,
+      "absolute_difference": 9.47065259548907e-10
+    },
+    {
+      "test": "Transition 2019-2021",
+      "scenario": "Matched random",
+      "method": "Random forest",
+      "column": "spearman_weight",
+      "original": 0.43853133857280613,
+      "stabilized": 0.4385368404584163,
+      "absolute_difference": 5.501885610159629e-06
+    },
+    {
+      "test": "Recent",
+      "scenario": "Empirical",
+      "method": "Renormalisation",
+      "column": "spearman_count",
+      "original": 0.5235462812701103,
+      "stabilized": 0.5235462857168035,
+      "absolute_difference": 4.4466932358488975e-09
+    },
+    {
+      "test": "Recent",
+      "scenario": "Empirical",
+      "method": "Renormalisation",
+      "column": "spearman_weight",
+      "original": 0.5236035537384516,
+      "stabilized": 0.5235462857168035,
+      "absolute_difference": 5.726802164807143e-05
+    },
+    {
+      "test": "Recent",
+      "scenario": "Empirical",
+      "method": "Median",
+      "column": "spearman_count",
+      "original": 0.33243484298786896,
+      "stabilized": 0.3325410412282803,
+      "absolute_difference": 0.00010619824041135928
+    },
+    {
+      "test": "Recent",
+      "scenario": "Empirical",
+      "method": "Median",
+      "column": "spearman_weight",
+      "original": 0.3317230755804648,
+      "stabilized": 0.3325410412282803,
+      "absolute_difference": 0.0008179656478154995
+    },
+    {
+      "test": "Recent",
+      "scenario": "Empirical",
+      "method": "Random forest",
+      "column": "spearman_count",
+      "original": 0.294538410877042,
+      "stabilized": 0.294538410877042,
+      "absolute_difference": 0.0
+    },
+    {
+      "test": "Recent",
+      "scenario": "Empirical",
+      "method": "Random forest",
+      "column": "spearman_weight",
+      "original": 0.29439398462214106,
+      "stabilized": 0.294538410877042,
+      "absolute_difference": 0.0001444262549009645
+    },
+    {
+      "test": "Recent",
+      "scenario": "Matched random",
+      "method": "Renormalisation",
+      "column": "spearman_count",
+      "original": 0.2948357857915365,
+      "stabilized": 0.2948357901054314,
+      "absolute_difference": 4.31389485244793e-09
+    },
+    {
+      "test": "Recent",
+      "scenario": "Matched random",
+      "method": "Renormalisation",
+      "column": "spearman_weight",
+      "original": 0.45585157530227927,
+      "stabilized": 0.4558515819720793,
+      "absolute_difference": 6.669800045600027e-09
+    },
+    {
+      "test": "Recent",
+      "scenario": "Matched random",
+      "method": "Median",
+      "column": "spearman_count",
+      "original": 0.31763761553817327,
+      "stabilized": 0.31763993151551384,
+      "absolute_difference": 2.315977340572317e-06
+    },
+    {
+      "test": "Recent",
+      "scenario": "Matched random",
+      "method": "Median",
+      "column": "spearman_weight",
+      "original": 0.526961051790933,
+      "stabilized": 0.5269654122253358,
+      "absolute_difference": 4.360434402772562e-06
+    },
+    {
+      "test": "Recent",
+      "scenario": "Matched random",
+      "method": "Random forest",
+      "column": "spearman_count",
+      "original": 0.29194538111406776,
+      "stabilized": 0.2919453853746999,
+      "absolute_difference": 4.260632124886143e-09
+    },
+    {
+      "test": "Recent",
+      "scenario": "Matched random",
+      "method": "Random forest",
+      "column": "spearman_weight",
+      "original": 0.4149962525705882,
+      "stabilized": 0.41499625862701683,
+      "absolute_difference": 6.056428636380673e-09
+    }
+  ],
+  "status": "Diagnostic experiment confirmed; full updated pipeline verification pending."
+}
