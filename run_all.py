@@ -15,9 +15,8 @@ def main():
     checks=verify_tables(src, primary, main, extra)
     (out/'reproduction_checks.json').write_text(json.dumps(checks,indent=2)+'\n', encoding='utf-8')
     matched=sum(x['status']=='match' for x in checks)
-    diagnostic=sum(x['status']=='match_with_documented_diagnostic_tolerance' for x in checks)
-    failed=len(checks)-matched-diagnostic
-    print(f'CSV verification: {matched} strict, {diagnostic} documented diagnostic tolerance, {failed} failed / {len(checks)}')
+    failed=len(checks)-matched
+    print(f'CSV verification: {matched} strict, {failed} failed / {len(checks)}')
     if failed:raise SystemExit('Archived tables differ or are missing; inspect reproduction_checks.json')
 
 if __name__=='__main__':
