@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0
+- Record the successful end-to-end Google Colab reproduction on 9 December 2026 (95/95 checksums, 9/9 tests, 37/37 CSV tables).
+- Add the structured reproduction report and align citation and Zenodo metadata with version 1.0.0.
+- No changes to scientific algorithms or archived numerical results relative to the successfully tested stabilized candidate.
+
 ## 1.0.0-rc1
 - Preserve original experiments and archived numerical results.
 - Add unified runner with dataset hash and strict CSV verification.
