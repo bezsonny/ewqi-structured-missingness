@@ -1,0 +1,45 @@
+{
+  "title": "EWQI Structured Missingness: Reproducible Research Software",
+  "upload_type": "software",
+  "description": "<p>Python research software for entropy-weighted hydrochemical water quality assessment under empirically observed structured missingness. It implements a fixed seven-parameter index, machine learning-based imputation using Random Forest and Ridge regression, matched missingness experiments, temporal and spatial validation, threshold-oriented evaluation, and deterministic lower-bound assessment.</p><p>The software supports a joint scientific study by Vitalii Bezsonnyi and Vitalina Babenko using the harmonized Ukrainian surface-water monitoring dataset, version 1.1.1. The source dataset is distributed separately. The software evaluates an adapted research index and does not establish statutory ecological status, drinking-water safety, or the performance of an operational IoT system.</p>",
+  "creators": [
+    {
+      "name": "Bezsonnyi, Vitalii",
+      "orcid": "0000-0001-8089-7724"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Babenko, Vitalina",
+      "orcid": "0000-0002-4816-4579",
+      "type": "Researcher"
+    }
+  ],
+  "version": "1.0.0-rc1",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "keywords": [
+    "water informatics",
+    "hydrochemical monitoring",
+    "entropy-weighted water quality index",
+    "structured missingness",
+    "machine learning",
+    "Random Forest",
+    "Ridge regression",
+    "reproducible research",
+    "Ukraine"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24041329",
+      "relation": "requires",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.24040748",
+      "relation": "references",
+      "resource_type": "software"
+    }
+  ]
+}
