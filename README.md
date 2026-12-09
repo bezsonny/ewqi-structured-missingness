@@ -1,5 +1,7 @@
 # EWQI Structured Missingness — v1.0.0
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25022051.svg)](https://doi.org/10.5281/zenodo.25022051)
+
 Research software accompanying the chapter by Vitalii Bezsonnyi and Vitalina Babenko, *Reliability of Machine Learning-Assisted Hydrochemical Water Quality Assessment under Structured Missingness: An Entropy-Based Approach for Smart Water Monitoring* (R3). This version is prepared for release as v1.0.0. The software is licensed under the MIT License; the archival DOI should be obtained from the published Zenodo record once available.
 
 ## Authorship and contributions
