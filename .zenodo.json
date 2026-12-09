@@ -1,7 +1,7 @@
 {
   "title": "EWQI Structured Missingness: Reproducible Research Software",
   "upload_type": "software",
-  "description": "<p>Python research software for entropy-weighted hydrochemical water quality assessment under empirically observed structured missingness. It implements a fixed seven-parameter index, machine learning-based imputation using Random Forest and Ridge regression, matched missingness experiments, temporal and spatial validation, threshold-oriented evaluation, and deterministic lower-bound assessment.</p><p>The software supports a joint scientific study by Vitalii Bezsonnyi and Vitalina Babenko using the harmonized Ukrainian surface-water monitoring dataset, version 1.1.1. The source dataset is distributed separately. The software evaluates an adapted research index and does not establish statutory ecological status, drinking-water safety, or the performance of an operational IoT system.</p>",
+  "description": "<p>Python research software for entropy-weighted hydrochemical water quality assessment under empirically observed structured missingness. It implements a fixed seven-parameter index, machine learning-based imputation using Random Forest and Ridge regression, matched missingness experiments, temporal and spatial validation, threshold-oriented evaluation, and deterministic lower-bound assessment.</p><p>The software supports a joint scientific study by Vitalii Bezsonnyi and Vitalina Babenko using the harmonized Ukrainian surface-water monitoring dataset, version 1.1.1. The source dataset is distributed separately. The software evaluates an adapted research index and does not establish statutory ecological status, drinking-water safety, or the performance of an operational IoT system.</p><p>The stabilized computational workflow was reproduced in a fresh Google Colab environment on 9 December 2026: all 37 declared CSV tables matched the archived reference results at the documented numerical tolerances, and all nine verification tests passed.</p>",
   "creators": [
     {
       "name": "Bezsonnyi, Vitalii",
@@ -15,9 +15,9 @@
       "type": "Researcher"
     }
   ],
-  "version": "1.0.0-rc1",
+  "version": "1.0.0",
   "access_right": "open",
-  "license": "mit",
+  "license": "MIT",
   "language": "eng",
   "keywords": [
     "water informatics",
@@ -34,12 +34,14 @@
     {
       "identifier": "10.5281/zenodo.24041329",
       "relation": "requires",
-      "resource_type": "dataset"
+      "resource_type": "dataset",
+      "scheme": "doi"
     },
     {
       "identifier": "10.5281/zenodo.24040748",
       "relation": "references",
-      "resource_type": "software"
+      "resource_type": "software",
+      "scheme": "doi"
     }
   ]
 }
