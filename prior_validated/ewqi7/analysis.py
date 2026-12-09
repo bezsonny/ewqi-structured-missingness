@@ -8,6 +8,8 @@ from pathlib import Path
 import numpy as np,pandas as pd
 from scipy.special import xlogy
 from scipy.stats import spearmanr
+# Stabilize rank ties only: round Spearman inputs to 10 decimal places.
+# EWQI, predictions and primary error metrics retain full precision.
 from sklearn.ensemble import RandomForestRegressor
 import matplotlib;matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -60,7 +62,7 @@ def run(name,train,testsets):
      bootstrap.append(dict(test=tn,scenario=scenario,baseline=baseline,MAE_reduction=delta.mean(),cluster_boot_p025=np.quantile(dist,.025),cluster_boot_p975=np.quantile(dist,.975),stations=len(unique)))
    for method,pred in preds.items():
     err=pred-truth;ae=np.abs(err);cl=np.searchsorted(thresholds,pred,side='left');rep=ae.reshape(reps,n).mean(1);severe=tc>=4
-    results.append(dict(configuration=name,test=tn,scenario=scenario,method=method,n_test=n,repetitions=reps,missing_fraction=1-obs.mean(),MAE=ae.mean(),RMSE=np.sqrt(np.mean(err**2)),bias=err.mean(),P95_error=np.quantile(ae,.95),rep_MAE_p025=np.quantile(rep,.025),rep_MAE_p975=np.quantile(rep,.975),class_agreement=(cl==tc).mean(),underclassification=(cl<tc).mean(),severe_n=int(severe.sum()),severe_missed=(cl[severe]<4).mean() if severe.any() else np.nan,spearman_count=spearmanr(1-obs,ae).statistic,spearman_weight=spearmanr(1-avail,ae).statistic))
+    results.append(dict(configuration=name,test=tn,scenario=scenario,method=method,n_test=n,repetitions=reps,missing_fraction=1-obs.mean(),MAE=ae.mean(),RMSE=np.sqrt(np.mean(err**2)),bias=err.mean(),P95_error=np.quantile(ae,.95),rep_MAE_p025=np.quantile(rep,.025),rep_MAE_p975=np.quantile(rep,.975),class_agreement=(cl==tc).mean(),underclassification=(cl<tc).mean(),severe_n=int(severe.sum()),severe_missed=(cl[severe]<4).mean() if severe.any() else np.nan,spearman_count=spearmanr(np.round(1-obs,10),np.round(ae,10)).statistic,spearman_weight=spearmanr(np.round(1-avail,10),np.round(ae,10)).statistic))
     if scenario=='Empirical':
      for c in sorted(set(np.round(masks@w,10))):
       ix=avail>=c-1e-9
